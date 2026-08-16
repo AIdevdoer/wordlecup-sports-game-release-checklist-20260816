@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Release Checklist for Small Browser Sports Games</title>
+  <meta name="description" content="A practical release checklist for small browser sports games, covering the first action, mobile layout, result state, sharing, and public verification.">
+  <style>
+    body { margin: 0; background: #f4f7f5; color: #17201b; font: 18px/1.65 system-ui, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 22px 80px; }
+    h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.08; }
+    h2 { margin-top: 2rem; }
+    a { color: #075f45; }
+    li { margin: 0.6rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>A Release Checklist for Small Browser Sports Games</h1>
+    <p>A small sports game can be technically complete and still be difficult to play. Before publishing, I run through a short checklist focused on what a first-time visitor actually experiences.</p>
+    <h2>Before the first action</h2>
+    <ul>
+      <li>The game name and task are visible without scrolling.</li>
+      <li>The primary control is obvious and works with keyboard input.</li>
+      <li>No popup or advertisement interrupts the first meaningful action.</li>
+    </ul>
+    <h2>During play</h2>
+    <ul>
+      <li>The layout remains stable when hints, guesses, or scores change.</li>
+      <li>Important colors have a text or shape equivalent.</li>
+      <li>A 390-pixel-wide screen can complete the round without horizontal scrolling.</li>
+    </ul>
+    <h2>At the result</h2>
+    <ul>
+      <li>The outcome explains what happened, not just whether the answer was correct.</li>
+      <li>Replay and share controls appear after the result rather than during the round.</li>
+      <li>Related games are relevant to the same sport or interaction style.</li>
+    </ul>
+    <p>I use <a href="https://wordlecup.today/">Wordle Cup</a> as the public test surface for these checks because it contains several short football and basketball games with different interaction patterns. Moving between them is a useful way to catch assumptions that one game template can hide.</p>
+    <h2>Public verification</h2>
+    <p>Finally, open the production URL in a clean session. Confirm that the page returns successfully, the main action works, the result state is reachable, and the share link points to the intended canonical page. A deployment log is evidence that code was uploaded; it is not evidence that a visitor can finish the game.</p>
+  </main>
+</body>
+</html>
